@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jahanzeb Asim – Marketing Portfolio</title>
+<meta name="claude:search" content="A personal marketing portfolio website for an MSc Marketing graduate covering brand, digital campaigns and market research. Visitors scroll through an about section, headline results, an experience timeline with filters, a social media portfolio and contact details. Bold cobalt and coral design with a dotted map illustration, like a modern agency or personal CV site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1013);--ink:light-dark(#0e0f12,#f1f1ee);--mute:light-dark(#5b5e66,#a3a6ad);--line:light-dark(#e6e6e3,#26282e);--soft:light-dark(#f4f4f1,#17191e);--blue:light-dark(#2340ff,#3550ff);--coral:#ff5b3a;--on:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,Inter,sans-serif;line-height:1.05;margin:0;font-weight:700}
+h2{font-size:clamp(30px,5vw,48px);letter-spacing:-.02em}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:clamp(64px,10vw,120px) 0}
+.lede{font-size:clamp(17px,2vw,20px);color:var(--mute);max-width:62ch}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:99px;font-weight:600;text-decoration:none;border:2px solid currentColor;background:none;color:inherit;font:600 15px Inter,sans-serif;cursor:pointer;transition:transform .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.fill{background:var(--coral);border-color:var(--coral);color:#fff}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:var(--blue);color:var(--on);transition:box-shadow .3s}
+nav.sh{box-shadow:0 6px 24px rgb(0 0 0/.18)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{font:800 18px Unbounded,sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:34px;height:34px;border-radius:50%;background:var(--coral);display:grid;place-items:center;font-style:normal;font-size:14px}
+nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+nav ul a{display:block;padding:10px 14px;border-radius:99px;text-decoration:none;font-weight:500;font-size:15px}
+nav ul a:hover{background:rgb(255 255 255/.14)}
+nav .cta{background:#fff;color:var(--blue)}nav .cta:hover{background:#fff}
+#mb{display:none;background:none;border:0;color:inherit;width:44px;height:44px;font-size:24px;cursor:pointer}
+@media(max-width:860px){#mb{display:block}nav ul{position:absolute;top:68px;left:0;right:0;flex-direction:column;background:var(--blue);padding:8px 16px 20px;display:none}nav ul.open{display:flex}}
+</style>
+<nav id="nav"><div class="wrap">
+  <a class="logo" href="#top"><i>JA</i>Jahanzeb Asim</a>
+  <button id="mb" aria-label="Open menu" aria-expanded="false">☰</button>
+  <ul id="menu">
+    <li><a href="#about">About</a></li>
+    <li><a href="#work">Experience</a></li>
+    <li><a href="#social">Social</a></li>
+    <li><a href="#edu">Education</a></li>
+    <li><a class="cta" href="#contact">Get in touch</a></li>
+  </ul>
+</div></nav>
+
+<style>
+.hero{background:var(--blue);color:var(--on);padding:clamp(40px,7vw,88px) 0 0;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.tag{display:inline-flex;gap:8px;align-items:center;background:rgb(255 255 255/.12);padding:8px 14px;border-radius:99px;font-size:14px;font-weight:500}
+.tag b{width:8px;height:8px;border-radius:50%;background:#5ef08a;box-shadow:0 0 0 4px rgb(94 240 138/.25)}
+.hero h1{font-size:clamp(40px,7vw,84px);font-weight:800;letter-spacing:-.035em;margin:22px 0 20px}
+.hero h1 span{display:block;color:var(--coral)}
+.hero p{font-size:clamp(17px,1.8vw,20px);max-width:46ch;opacity:.88;margin:0 0 30px}
+.hero .acts{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:clamp(40px,6vw,72px)}
+.map{position:relative;aspect-ratio:600/430}
+.map svg{width:100%;height:100%;display:block}
+.chip{position:absolute;background:#fff;color:#0e0f12;border-radius:16px;padding:12px 16px;box-shadow:0 14px 40px rgb(0 0 30/.28);animation:fl 6s ease-in-out infinite}
+.chip strong{display:block;font:800 clamp(18px,2.4vw,26px) Unbounded,sans-serif;color:var(--blue)}
+.chip small{font-size:13px;color:#5b5e66}
+.c1{left:-2%;top:58%}.c2{right:0;top:2%;animation-delay:-2s}.c3{left:30%;bottom:-2%;animation-delay:-4s}
+@keyframes fl{50%{transform:translateY(-10px)}}
+.arc{stroke-dasharray:6 8;animation:dash 2.4s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-56}}
+.pin{animation:pulse 2.4s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(3.2)}}
+.ticker{background:var(--coral);color:#fff;overflow:hidden;white-space:nowrap;font:700 clamp(15px,2vw,19px) Unbounded,sans-serif;padding:16px 0}
+.ticker div{display:inline-flex;gap:40px;animation:tk 40s linear infinite;padding-right:40px}
+.ticker span::after{content:"✦";margin-left:40px;opacity:.6}
+@keyframes tk{to{transform:translateX(-50%)}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.map{margin:0 4% 40px}}
+</style>
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="tag"><b></b>Open to graduate marketing roles · UK</span>
+      <h1>Marketing that moves <span>people to act.</span></h1>
+      <p>I'm Jahanzeb, an MSc Marketing graduate from Queen's University Belfast. I work across brand marketing, digital campaigns, market research and content strategy.</p>
+      <div class="acts">
+        <a class="btn fill" href="#work">See my work →</a>
+        <a class="btn" href="Jahanzeb_Asim_CV.pdf" download>Download CV ↓</a>
+        <a class="btn" href="https://www.linkedin.com/in/jahanzeb-asim-965327254" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="map" aria-label="Map of where I've worked and studied: Karachi, Milan, Belfast, plus market research in Oman and Syria">
+      <svg viewBox="0 0 600 430" role="img">
+        <defs>
+          <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#fff" opacity=".22"/></pattern>
+          <radialGradient id="fade"><stop offset=".55" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient>
+          <mask id="m"><rect width="600" height="430" fill="url(#fade)"/></mask>
+        </defs>
+        <rect width="600" height="430" fill="url(#dots)" mask="url(#m)"/>
+        <g fill="none" stroke-width="2.5">
+          <path class="arc" d="M522 331 Q 380 120 175 147" stroke="#ff5b3a"/>
+          <path class="arc" d="M175 147 Q 120 70 85 66" stroke="#ff5b3a"/>
+          <path d="M85 66 Q 300 120 338 255" stroke="#fff" opacity=".45" stroke-dasharray="2 6"/>
+          <path d="M85 66 Q 360 140 471 343" stroke="#fff" opacity=".45" stroke-dasharray="2 6"/>
+        </g>
+        <g font-family="Inter,sans-serif" font-size="14" fill="#fff" font-weight="600">
+          <circle class="pin" cx="85" cy="66" r="7" fill="#ff5b3a"/><circle cx="85" cy="66" r="7" fill="#ff5b3a" stroke="#fff" stroke-width="2.5"/>
+          <text x="100" y="52">Belfast</text><text x="100" y="69" font-weight="400" opacity=".75" font-size="12">MSc Marketing, now</text>
+          <circle cx="175" cy="147" r="6" fill="#fff"/>
+          <text x="190" y="152">Milan</text><text x="190" y="168" font-weight="400" opacity=".75" font-size="12">Business study visit</text>
+          <circle cx="338" cy="255" r="5" fill="#fff" opacity=".8"/>
+          <text x="298" y="284" opacity=".9">Syria</text>
+          <circle cx="471" cy="343" r="5" fill="#fff" opacity=".8"/>
+          <text x="420" y="376" opacity=".9">Oman</text><text x="380" y="392" font-weight="400" opacity=".75" font-size="12">Pharma market research</text>
+          <circle class="pin" cx="522" cy="331" r="7" fill="#ff5b3a"/><circle cx="522" cy="331" r="7" fill="#ff5b3a" stroke="#fff" stroke-width="2.5"/>
+          <text x="492" y="310">Karachi</text>
+        </g>
+      </svg>
+      <div class="chip c1"><strong>Top 5</strong><small>Coca-Cola ambassador, nationwide</small></div>
+      <div class="chip c2"><strong>13</strong><small>international markets analysed</small></div>
+      <div class="chip c3"><strong>300+</strong><small>students reached at QBS</small></div>
+    </div>
+  </div>
+  <div class="ticker" aria-hidden="true"><div id="tk"></div></div>
+</header>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(32px,6vw,80px);align-items:start}
+.about h2 span{color:var(--blue)}
+.about .txt p{font-size:clamp(17px,1.7vw,19px);margin:0 0 18px}
+.logos{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.logos span{padding:10px 16px;border:1.5px solid var(--line);border-radius:99px;font-weight:600;font-size:15px}
+.stats{background:var(--soft)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+.st{padding:clamp(28px,4vw,44px) clamp(12px,2vw,28px);border-left:1.5px solid var(--line)}
+.st:first-child{border-left:0}
+.st b{display:block;font:800 clamp(38px,6vw,68px)/1 Unbounded,sans-serif;color:var(--blue);letter-spacing:-.03em}
+.st b em{font-style:normal;color:var(--coral)}
+.st p{margin:12px 0 0;color:var(--mute);font-size:15px}
+@media(max-width:860px){.about .wrap{grid-template-columns:minmax(0,1fr)}.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.st:nth-child(3){border-left:0}.st:nth-child(n+3){border-top:1.5px solid var(--line)}}
+</style>
+<section class="about" id="about"><div class="wrap">
+  <h2 class="rv">Ideas in.<br><span>Results out.</span></h2>
+  <div class="txt rv">
+    <p>I've worked with organisations including Coca-Cola İçecek, National Foods, Martin Dow (Merck) and Queen's Business School, helping improve campaign visibility, student engagement and marketing performance.</p>
+    <p>I enjoy turning marketing ideas into measurable results through strategic thinking, creativity and data-driven decision making. I bring first-hand market knowledge of South Asia and the Middle East. I'm fluent in English and Urdu, with conversational Spanish (A2).</p>
+    <div class="logos"><span>Coca-Cola İçecek</span><span>National Foods</span><span>Martin Dow · Merck</span><span>Queen's Business School</span><span>IoBM</span></div>
+  </div>
+</div></section>
+<div class="stats"><div class="wrap">
+  <div class="st"><b data-n="200">0<em>%</em></b><p>increase in engagement across 10+ SHRS campaigns</p></div>
+  <div class="st"><b data-n="40">0<em>%</em></b><p>higher event attendance across a 500+ student audience</p></div>
+  <div class="st"><b data-n="180">0<em>+</em></b><p>registrations from my Coca-Cola İçecek campus campaign</p></div>
+  <div class="st"><b data-n="300">0<em>+</em></b><p>student engagements per campaign cycle at QBS Connect</p></div>
+</div></div>
+
+<style>
+.work h2{margin-bottom:14px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 36px}
+.filters button{min-height:44px;padding:0 18px;border-radius:99px;border:1.5px solid var(--line);background:none;color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.jobs{display:grid;gap:16px}
+.job{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(16px,3vw,40px);padding:clamp(22px,3vw,34px);border:1.5px solid var(--line);border-radius:24px;transition:border-color .25s,transform .25s}
+.job:hover{border-color:var(--blue);transform:translateY(-3px)}
+.job.hide{display:none}
+.job .org{font:700 clamp(19px,2.2vw,24px)/1.15 Unbounded,sans-serif}
+.job .role{color:var(--blue);font-weight:600;margin-top:8px}
+.job .dt{color:var(--mute);font-size:14px;margin-top:4px}
+.job .kpi{display:inline-block;margin-top:14px;background:var(--coral);color:#fff;font-weight:700;padding:6px 12px;border-radius:10px;font-size:14px}
+.job ul{margin:0;padding-left:20px}.job li{margin-bottom:6px}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.pills span{background:var(--soft);padding:5px 12px;border-radius:99px;font-size:13px;font-weight:500}
+@media(max-width:720px){.job{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="work" id="work"><div class="wrap">
+  <h2 class="rv">Experience</h2>
+  <p class="lede rv">Brand, digital and research roles across FMCG, pharma and higher education.</p>
+  <div class="filters" role="group" aria-label="Filter experience" id="flt"></div>
+  <div class="jobs" id="jobs"></div>
+</div></section>
+
+<style>
+.social{background:var(--ink);color:var(--bg)}
+.social .lede{color:inherit;opacity:.72}
+.social .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end;margin-bottom:48px}
+.phones{display:flex;gap:clamp(14px,2.5vw,28px);overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 2px 26px}
+.ph{flex:0 0 clamp(220px,26vw,270px);scroll-snap-align:start;aspect-ratio:9/18;border-radius:34px;background:#1d1f25;padding:10px;box-shadow:0 0 0 2px #33363e}
+.scr{height:100%;border-radius:26px;overflow:hidden;display:flex;flex-direction:column;color:#fff;position:relative}
+.scr .hd{display:flex;align-items:center;gap:8px;padding:14px;font:600 12px Inter,sans-serif;background:rgb(0 0 0/.18)}
+.scr .hd i{width:24px;height:24px;border-radius:50%;background:#fff;opacity:.9}
+.scr .bd{flex:1;display:flex;flex-direction:column;justify-content:center;padding:18px;gap:8px}
+.scr .bd b{font:800 clamp(24px,3vw,32px)/1 Unbounded,sans-serif}
+.scr .ft{padding:12px 14px;font-size:12px;display:flex;gap:14px;opacity:.85}
+.cap{color:inherit;opacity:.8;margin-top:12px;font-weight:600}
+table{width:100%;border-collapse:collapse;margin-top:56px;font-size:15px}
+th{text-align:left;font-weight:600;opacity:.6;padding:12px 10px;border-bottom:1.5px solid rgb(127 127 127/.35)}
+td{padding:16px 10px;border-bottom:1px solid rgb(127 127 127/.25)}
+td:first-child{font-weight:700}
+.note{font-size:13px;opacity:.6;margin-top:6px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:40px}
+.tags span{border:1.5px solid rgb(127 127 127/.4);padding:8px 14px;border-radius:99px;font-size:14px}
+@media(max-width:860px){.social .top{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;opacity:.6;font-weight:400}}
+</style>
+<section class="social" id="social"><div class="wrap">
+  <div class="top">
+    <h2 class="rv">Social media portfolio</h2>
+    <p class="lede rv">From university campaigns to football content, I've planned, designed and managed social media that delivers real engagement.</p>
+  </div>
+  <div class="phones" id="phones"></div>
+  <p class="note">Illustrative mock-ups of the post formats I create.</p>
+  <table class="stack"><thead><tr><th>Brand</th><th>Role</th><th>Platforms</th></tr></thead><tbody id="tb"></tbody></table>
+  <div class="tags" id="tags"></div>
+</div></section>
+
+<style>
+.edu .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}
+.card{padding:28px;border-radius:24px;background:var(--soft);display:flex;flex-direction:column;gap:10px}
+.card .yr{font:700 14px Inter,sans-serif;color:var(--blue)}
+.card h3{font-size:19px;line-height:1.2}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.card.hi{background:var(--blue);color:#fff}.card.hi .yr{color:#fff;opacity:.75}.card.hi p{color:#fff;opacity:.85}
+.kit{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:20px;align-items:center;margin-top:48px}
+.kit h3{font-size:22px}
+.kit div{display:flex;flex-wrap:wrap;gap:10px}
+.kit span{padding:10px 16px;border-radius:99px;background:var(--blue);color:#fff;font-weight:600;font-size:15px}
+@media(max-width:720px){.kit{grid-template-columns:minmax(0,1fr)}}
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,48px);margin-top:clamp(64px,9vw,110px);padding-top:clamp(40px,6vw,64px);border-top:1.5px solid var(--line)}
+.why div b{font:800 clamp(40px,5vw,56px)/1 Unbounded,sans-serif;color:var(--coral)}
+.why h3{font-size:22px;margin:14px 0 8px}
+.why p{margin:0;color:var(--mute)}
+@media(max-width:960px){.edu .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.why{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.edu .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="edu" id="edu"><div class="wrap">
+  <h2 class="rv">Education &amp; leadership</h2>
+  <div class="grid" id="eg"></div>
+  <div class="kit rv"><h3>Toolkit</h3><div>
+    <span>Canva</span><span>Google Analytics</span><span>Microsoft Excel</span><span>PowerPoint</span><span>Word</span><span>Instagram</span><span>LinkedIn</span><span>Facebook</span><span>SharePoint</span><span>Canvas</span>
+  </div></div>
+  <div class="why">
+    <div class="rv"><b>↗</b><h3>Data-driven</h3><p>I turn analytics into marketing decisions you can act on.</p></div>
+    <div class="rv"><b>✳</b><h3>Creative</h3><p>Experienced in making engaging content across multiple digital platforms.</p></div>
+    <div class="rv"><b>◎</b><h3>Results-focused</h3><p>I care about campaigns that create measurable impact.</p></div>
+  </div>
+</div></section>
+
+<style>
+.contact{background:var(--coral);color:#fff}
+.contact h2{font-size:clamp(40px,8vw,96px);font-weight:800;letter-spacing:-.04em}
+.contact .row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:48px}
+.ci{background:rgb(255 255 255/.14);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:6px;text-decoration:none;transition:background .2s}
+a.ci:hover{background:rgb(255 255 255/.24)}
+.ci small{opacity:.8;font-size:14px}
+.ci span{font-weight:600;font-size:16px;overflow-wrap:anywhere}
+.ci button{align-self:flex-start;margin-top:8px;min-height:40px;padding:0 14px;border-radius:99px;border:1.5px solid #fff;background:none;color:#fff;font:600 14px Inter,sans-serif;cursor:pointer}
+footer{background:var(--ink);color:var(--bg);padding:28px 0;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+@media(max-width:960px){.contact .row{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.contact .row{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="contact" id="contact"><div class="wrap">
+  <h2 class="rv">Let's build something great together.</h2>
+  <div class="row">
+    <div class="ci"><small>Email</small><span id="em">jahanzebasim12@gmail.com</span><button id="cp">Copy email</button></div>
+    <a class="ci" href="tel:+447721874988"><small>Phone</small><span>+44 7721 874988</span></a>
+    <div class="ci"><small>Location</small><span>United Kingdom</span></div>
+    <a class="ci" href="https://www.linkedin.com/in/jahanzeb-asim-965327254" target="_blank" rel="noopener"><small>LinkedIn</small><span>jahanzeb-asim-965327254 ↗</span></a>
+  </div>
+  <a class="btn" style="margin-top:32px;background:#fff;color:var(--coral);border-color:#fff" href="Jahanzeb_Asim_CV.pdf" download>Download my CV ↓</a>
+</div></section>
+<footer><div class="wrap"><span>© 2026 Jahanzeb Asim</span><span>MSc Marketing · Queen's University Belfast</span></div></footer>
+
+<script>
+{
+const jobs=[
+ {c:'commercial',org:'BT Group',d:'Oct 2026 – present · Belfast',role:'Customer Service & Sales Advisor',kpi:'20–40 customer calls a day',pts:['Resolve billing enquiries, complaints and service issues using BT’s customer and billing systems','Work towards sales targets, recommending BT and EE products including mobile SIM plans','Explain product features, pricing and options so customers can make informed decisions'],tags:['Sales','Customer insight','Communication']},
+ {c:'digital',org:"Queen's Business School Connect",d:'Oct 2025 – Jul 2026 · Belfast',role:'Marketing Executive, Events & Communications',kpi:'15+ events supported',pts:['Planned and delivered integrated campaigns across email, social media, Canvas, SharePoint and digital screens, generating 300+ student engagements per campaign cycle','Coordinated content creators, event organisers and university stakeholders, managing briefs, deadlines and brand consistency','Improved student communication journeys, guiding 50+ students per term'],tags:['Integrated campaigns','Event marketing','Stakeholders']},
+ {c:'brand',org:'Coca-Cola İçecek (CCI)',d:'Jan – Jul 2025',role:'Brand Ambassador & Campaign Lead',kpi:'3rd nationally · Top 5 ambassador',pts:['Led a multi-channel campaign for the Management Trainee programme through campus presentations, Instagram, Facebook and WhatsApp, generating 180+ registrations','Built relationships with 5+ student societies and senior faculty to widen reach','Tailored content by audience, monitored engagement and adjusted messaging to lift performance'],tags:['Campaign lead','Social media','Partnerships']},
+ {c:'brand',org:'Strategic HR Society, IoBM',d:'Jun 2023 – May 2025',role:'Marketing & Corporate Department Director',kpi:'+200% engagement',pts:['Led a 30-member team delivering 10+ campaigns, using engagement data to refine content; engagement up 200% and event attendance up 40% across 500+ students','Secured four corporate sponsorships and helped raise PKR 500,000','Managed relationships with corporate partners, societies and university stakeholders'],tags:['Team leadership','Sponsorship','Data-led content']},
+ {c:'brand',org:'National Foods Limited',d:'Jul – Aug 2023',role:'Marketing Intern',pts:['Supported brand marketing across multiple FMCG categories, creating consumer-facing promotional content','Contributed to recipe-mix packaging and creative concepts','Worked with 2+ creative agencies, reviewing assets and coordinating feedback','Ran competitor and retail observations with sales, trade marketing and brand teams'],tags:['FMCG','Packaging','Agencies']},
+ {c:'research',org:'Martin Dow Marker (formerly Merck Pakistan)',d:'Jun – Jul 2023',role:'International Marketing Intern',kpi:'13+ markets analysed',pts:['Researched 13+ international pharmaceutical markets, analysing competitor pricing, portfolios, customer behaviour and market dynamics','Assessed expansion into Oman and Syria, including market conditions, registration requirements and competitive positioning','Prepared market intelligence reports and presented recommendations to senior International Business staff'],tags:['Market research','Competitor analysis','Pricing']},
+ {c:'digital',org:'Rizz-United FC',role:'Founder & Content Creator',pts:['Built the club’s Instagram from scratch','Produced match graphics, short-form videos, countdowns and thumbnails','Managed content strategy, posting schedule and community engagement'],tags:['Short-form video','Content strategy','Community']}
+];
+const F=[['all','All'],['brand','Brand'],['digital','Digital & social'],['research','Research'],['commercial','Sales']];
+const flt=document.getElementById('flt'),jb=document.getElementById('jobs');
+flt.innerHTML=F.map(([k,l],i)=>`<button data-k="${k}" aria-pressed="${!i}">${l}</button>`).join('');
+jb.innerHTML=jobs.map(j=>`<article class="job rv" data-c="${j.c}"><div><div class="org">${j.org}</div><div class="role">${j.role}</div>${j.d?`<div class="dt">${j.d}</div>`:''}${j.kpi?`<span class="kpi">${j.kpi}</span>`:''}</div><div><ul>${j.pts.map(p=>`<li>${p}</li>`).join('')}</ul><div class="pills">${j.tags.map(t=>`<span>${t}</span>`).join('')}</div></div></article>`).join('');
+flt.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;flt.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));jb.querySelectorAll('.job').forEach(j=>j.classList.toggle('hide',b.dataset.k!=='all'&&j.dataset.c!==b.dataset.k))});
+
+const ph=[
+ {bg:'linear-gradient(160deg,#e4002b,#8a0019)',h:'campus_ambassador',k:'Sign up today',s:'Campus campaign · story',cap:'Campaign promotion'},
+ {bg:'linear-gradient(160deg,#2340ff,#0b1580)',h:'qbs.connect',k:'Event this Thursday',s:'Event branding · carousel',cap:'Event promotion'},
+ {bg:'linear-gradient(160deg,#111,#2b2f36)',h:'rizz.united.fc',k:'Matchday',s:'2 days to go · countdown',cap:'Match graphics'},
+ {bg:'linear-gradient(160deg,#ff5b3a,#c2261b)',h:'rizz.united.fc',k:'▶ Reel',s:'Short-form video · highlights',cap:'Reels & short-form'}
+];
+document.getElementById('phones').innerHTML=ph.map(p=>`<div><div class="ph"><div class="scr" style="background:${p.bg}"><div class="hd"><i></i>${p.h}</div><div class="bd"><b>${p.k}</b><span>${p.s}</span></div><div class="ft"><span>♥</span><span>💬</span><span>↗</span></div></div></div><div class="cap">${p.cap}</div></div>`).join('');
+const rows=[["Queen's Business School Connect",'Social Media & Marketing','Instagram, LinkedIn, Digital Screens'],['SHRS IoBM','Marketing Director','Instagram, Facebook, LinkedIn, Banners'],['Rizz-United FC','Founder & Content Creator','Instagram'],['Coca-Cola Campus Campaign','Brand Ambassador','Instagram, WhatsApp, Facebook']];
+const hd=['Brand','Role','Platforms'];
+document.getElementById('tb').innerHTML=rows.map(r=>`<tr>${r.map((c,i)=>`<td data-l="${hd[i]}">${c}</td>`).join('')}</tr>`).join('');
+const sk=['Content planning','Graphic design','Video editing','Event promotion','Social media scheduling','Trend analysis','Thumbnail creation','Carousel posts','Story templates','Sponsor posts','Community engagement','Cross-platform marketing'];
+document.getElementById('tags').innerHTML=sk.map(s=>`<span>${s}</span>`).join('');
+const t=['Brand strategy','Digital campaigns','Market research','Content strategy','Social media','Event marketing','International markets','Consumer insight'];
+document.getElementById('tk').innerHTML=[...t,...t].map(s=>`<span>${s}</span>`).join('');
+
+const ed=[
+ {y:'2025 – 2026',h:'MSc Marketing',p:"Queen's University Belfast",hi:1},
+ {y:'2020 – 2024',h:'BBA (Hons) Marketing',p:'Institute of Business Management (IoBM), Pakistan'},
+ {y:'Study visit',h:'International Business, Milan',p:'International business study visit to Milan'},
+ {y:'Leadership',h:'Department Director, 30-person team',p:'Strategic HR Society, IoBM: four corporate sponsorships secured'}
+];
+document.getElementById('eg').innerHTML=ed.map(e=>`<div class="card rv${e.hi?' hi':''}"><span class="yr">${e.y}</span><h3>${e.h}</h3><p>${e.p}</p></div>`).join('');
+
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;co.unobserve(e.target);const b=e.target,n=+b.dataset.n,em=b.querySelector('em'),suf=em?em.outerHTML:'';if(rm){b.innerHTML=n+suf;return}const t0=performance.now();const step=t=>{const k=Math.min(1,(t-t0)/1400),v=Math.round(n*(1-(1-k)**3));b.innerHTML=v+suf;if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}),{threshold:.5});
+document.querySelectorAll('[data-n]').forEach(el=>co.observe(el));
+
+const nav=document.getElementById('nav'),mb=document.getElementById('mb'),menu=document.getElementById('menu');
+addEventListener('scroll',()=>nav.classList.toggle('sh',scrollY>10),{passive:true});
+mb.addEventListener('click',()=>{const o=menu.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+menu.addEventListener('click',e=>{if(e.target.tagName==='A'){menu.classList.remove('open');mb.setAttribute('aria-expanded',false)}});
+const cp=document.getElementById('cp');
+cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById('em').textContent);cp.textContent='Copied ✓'}catch(e){cp.textContent='Select & copy above'}setTimeout(()=>cp.textContent='Copy email',2200)});
+}
+</script>
+</body>
+</html>
