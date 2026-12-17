@@ -312,7 +312,7 @@ flt.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return
 
 const V='AQMRgHTyxeKVDihOTTDOT6rgcKOdScMZligWwaOe4tCTu6a3ZK_g8u-77knO7BSb-kK9VeIcZygKWKiSPenxpYsh.mp4';
 const gl=[['IMG_7795.jpg','Chinese & Lunar New Year poster on QBS digital screens'],['IMG_0188.jpg','Lunar New Year recap post on @qbsconnect'],['IMG_0228.jpg','Dress for Success event poster'],['IMG_5361%202.jpg','Lunar New Year 2026 event setup'],['IMG_0230.jpg','Library Connect event poster'],['IMG_9009.JPG','QBS Connect team on campus digital screens']];
-document.getElementById('gal').innerHTML=`<div class="vid rv"><video src="img/${V}" muted loop playsinline controls preload="metadata"></video><span>Event reel</span></div>`+gl.map(([s,c])=>Z(s,c,1)).join('');
+document.getElementById('gal').innerHTML=`<div class="vid rv"><video src="img/${V}" muted loop playsinline controls preload="metadata"></video><span>QBS Connect iftar event</span></div>`+gl.map(([s,c])=>Z(s,c,1)).join('');
 const rows=[["Queen's Business School Connect",'Social Media & Marketing','Instagram, LinkedIn, Digital Screens'],['SHRS IoBM','Marketing Director','Instagram, Facebook, LinkedIn, Banners'],['Rizz-United FC','Founder & Content Creator','Instagram'],['Coca-Cola Campus Campaign','Brand Ambassador','Instagram, WhatsApp, Facebook']];
 const hd=['Brand','Role','Platforms'];
 document.getElementById('tb').innerHTML=rows.map(r=>`<tr>${r.map((c,i)=>`<td data-l="${hd[i]}">${c}</td>`).join('')}</tr>`).join('');
