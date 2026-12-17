@@ -25,6 +25,15 @@ section{padding:clamp(64px,10vw,120px) 0}
 .btn.fill{background:var(--coral);border-color:var(--coral);color:#fff}
 :focus-visible{outline:3px solid var(--coral);outline-offset:3px}
 .rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
+.media{display:flex;gap:10px;margin-top:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px}
+.media button{flex:0 0 auto;padding:0;border:0;border-radius:14px;overflow:hidden;cursor:zoom-in;background:var(--soft);scroll-snap-align:start}
+.media img{display:block;height:150px;width:auto;max-width:280px;object-fit:cover;transition:transform .3s}
+.media button:hover img{transform:scale(1.05)}
+#lb{border:0;padding:0;background:transparent;max-width:94vw;max-height:92vh;overflow:visible}
+#lb::backdrop{background:rgb(0 0 0/.85)}
+#lb img{display:block;max-width:94vw;max-height:84vh;border-radius:12px}
+#lb p{color:#fff;margin:10px 0 0;font-size:15px;text-align:center}
+#lbx{position:fixed;top:16px;right:16px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#000;font-size:22px;cursor:pointer}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -122,7 +131,7 @@ nav .cta{background:#fff;color:var(--blue)}nav .cta:hover{background:#fff}
       </svg>
       <div class="chip c1"><strong>Top 5</strong><small>Coca-Cola ambassador, nationwide</small></div>
       <div class="chip c2"><strong>13</strong><small>international markets analysed</small></div>
-      <div class="chip c3"><strong>300+</strong><small>students reached at QBS</small></div>
+      <div class="chip c3"><strong>1.8M+</strong><small>organic views on one reel</small></div>
     </div>
   </div>
   <div class="ticker" aria-hidden="true"><div id="tk"></div></div>
@@ -133,7 +142,10 @@ nav .cta{background:#fff;color:var(--blue)}nav .cta:hover{background:#fff}
 .about h2 span{color:var(--blue)}
 .about .txt p{font-size:clamp(17px,1.7vw,19px);margin:0 0 18px}
 .logos{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
-.logos span{padding:10px 16px;border:1.5px solid var(--line);border-radius:99px;font-weight:600;font-size:15px}
+.logos{background:#fff;border-radius:24px;padding:22px 26px;align-items:center;justify-content:space-around;gap:20px 30px}
+.logos img{height:42px;width:auto;max-width:40%;object-fit:contain}
+.logos img[alt=Merck]{height:64px;margin:-10px 0}
+.logos img[alt="National Foods"]{height:72px}
 .stats{background:var(--soft)}
 .stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
 .st{padding:clamp(28px,4vw,44px) clamp(12px,2vw,28px);border-left:1.5px solid var(--line)}
@@ -148,12 +160,12 @@ nav .cta{background:#fff;color:var(--blue)}nav .cta:hover{background:#fff}
   <div class="txt rv">
     <p>I've worked with organisations including Coca-Cola İçecek, National Foods, Martin Dow (Merck) and Queen's Business School, helping improve campaign visibility, student engagement and marketing performance.</p>
     <p>I enjoy turning marketing ideas into measurable results through strategic thinking, creativity and data-driven decision making. I bring first-hand market knowledge of South Asia and the Middle East. I'm fluent in English and Urdu, with conversational Spanish (A2).</p>
-    <div class="logos"><span>Coca-Cola İçecek</span><span>National Foods</span><span>Martin Dow · Merck</span><span>Queen's Business School</span><span>IoBM</span></div>
+    <div class="logos"><img src="img/Coca-Cola_logo.svg.png" alt="Coca-Cola"><img src="img/Merck.png.webp" alt="Merck"><img src="img/Martin_Dow_logo.png" alt="Martin Dow"><img src="img/images-removebg-preview-2.png" alt="National Foods"><img src="img/QUB_QBS_Logo_Red_Landscape-2.png" alt="Queen's University Belfast and Queen's Business School"></div>
   </div>
 </div></section>
 <div class="stats"><div class="wrap">
   <div class="st"><b data-n="200">0<em>%</em></b><p>increase in engagement across 10+ SHRS campaigns</p></div>
-  <div class="st"><b data-n="40">0<em>%</em></b><p>higher event attendance across a 500+ student audience</p></div>
+  <div class="st"><b data-n="1.8" data-d="1">0<em>M+</em></b><p>organic views on my highest-performing Instagram reel</p></div>
   <div class="st"><b data-n="180">0<em>+</em></b><p>registrations from my Coca-Cola İçecek campus campaign</p></div>
   <div class="st"><b data-n="300">0<em>+</em></b><p>student engagements per campaign cycle at QBS Connect</p></div>
 </div></div>
@@ -195,7 +207,11 @@ nav .cta{background:#fff;color:var(--blue)}nav .cta:hover{background:#fff}
 .scr .bd{flex:1;display:flex;flex-direction:column;justify-content:center;padding:18px;gap:8px}
 .scr .bd b{font:800 clamp(24px,3vw,32px)/1 Unbounded,sans-serif}
 .scr .ft{padding:12px 14px;font-size:12px;display:flex;gap:14px;opacity:.85}
-.cap{color:inherit;opacity:.8;margin-top:12px;font-weight:600}
+.gal{columns:4 220px;column-gap:14px}
+.gal button{display:block;width:100%;margin:0 0 14px;padding:0;border:0;border-radius:18px;overflow:hidden;break-inside:avoid;position:relative;cursor:zoom-in;background:#222;color:#fff;text-align:left}
+.gal img{display:block;width:100%;height:auto;transition:transform .4s}
+.gal button:hover img{transform:scale(1.04)}
+.gal span{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 12px;background:linear-gradient(transparent,rgb(0 0 0/.75));font:600 14px/1.35 Inter,sans-serif}
 table{width:100%;border-collapse:collapse;margin-top:56px;font-size:15px}
 th{text-align:left;font-weight:600;opacity:.6;padding:12px 10px;border-bottom:1.5px solid rgb(127 127 127/.35)}
 td{padding:16px 10px;border-bottom:1px solid rgb(127 127 127/.25)}
@@ -211,8 +227,7 @@ td:first-child{font-weight:700}
     <h2 class="rv">Social media portfolio</h2>
     <p class="lede rv">From university campaigns to football content, I've planned, designed and managed social media that delivers real engagement.</p>
   </div>
-  <div class="phones" id="phones"></div>
-  <p class="note">Illustrative mock-ups of the post formats I create.</p>
+  <div class="gal" id="gal"></div>
   <table class="stack"><thead><tr><th>Brand</th><th>Role</th><th>Platforms</th></tr></thead><tbody id="tb"></tbody></table>
   <div class="tags" id="tags"></div>
 </div></section>
@@ -276,30 +291,26 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 </div></section>
 <footer><div class="wrap"><span>© 2026 Jahanzeb Asim</span><span>MSc Marketing · Queen's University Belfast</span></div></footer>
 
+<dialog id="lb" aria-label="Image viewer"><button id="lbx" aria-label="Close">×</button><img alt=""><p></p></dialog>
 <script>
 {
 const jobs=[
  {c:'commercial',org:'BT Group',d:'Oct 2026 – present · Belfast',role:'Customer Service & Sales Advisor',kpi:'20–40 customer calls a day',pts:['Resolve billing enquiries, complaints and service issues using BT’s customer and billing systems','Work towards sales targets, recommending BT and EE products including mobile SIM plans','Explain product features, pricing and options so customers can make informed decisions'],tags:['Sales','Customer insight','Communication']},
  {c:'digital',org:"Queen's Business School Connect",d:'Oct 2025 – Jul 2026 · Belfast',role:'Marketing Executive, Events & Communications',kpi:'15+ events supported',pts:['Planned and delivered integrated campaigns across email, social media, Canvas, SharePoint and digital screens, generating 300+ student engagements per campaign cycle','Coordinated content creators, event organisers and university stakeholders, managing briefs, deadlines and brand consistency','Improved student communication journeys, guiding 50+ students per term'],tags:['Integrated campaigns','Event marketing','Stakeholders']},
  {c:'brand',org:'Coca-Cola İçecek (CCI)',d:'Jan – Jul 2025',role:'Brand Ambassador & Campaign Lead',kpi:'3rd nationally · Top 5 ambassador',pts:['Led a multi-channel campaign for the Management Trainee programme through campus presentations, Instagram, Facebook and WhatsApp, generating 180+ registrations','Built relationships with 5+ student societies and senior faculty to widen reach','Tailored content by audience, monitored engagement and adjusted messaging to lift performance'],tags:['Campaign lead','Social media','Partnerships']},
- {c:'brand',org:'Strategic HR Society, IoBM',d:'Jun 2023 – May 2025',role:'Marketing & Corporate Department Director',kpi:'+200% engagement',pts:['Led a 30-member team delivering 10+ campaigns, using engagement data to refine content; engagement up 200% and event attendance up 40% across 500+ students','Secured four corporate sponsorships and helped raise PKR 500,000','Managed relationships with corporate partners, societies and university stakeholders'],tags:['Team leadership','Sponsorship','Data-led content']},
- {c:'brand',org:'National Foods Limited',d:'Jul – Aug 2023',role:'Marketing Intern',pts:['Supported brand marketing across multiple FMCG categories, creating consumer-facing promotional content','Contributed to recipe-mix packaging and creative concepts','Worked with 2+ creative agencies, reviewing assets and coordinating feedback','Ran competitor and retail observations with sales, trade marketing and brand teams'],tags:['FMCG','Packaging','Agencies']},
- {c:'research',org:'Martin Dow Marker (formerly Merck Pakistan)',d:'Jun – Jul 2023',role:'International Marketing Intern',kpi:'13+ markets analysed',pts:['Researched 13+ international pharmaceutical markets, analysing competitor pricing, portfolios, customer behaviour and market dynamics','Assessed expansion into Oman and Syria, including market conditions, registration requirements and competitive positioning','Prepared market intelligence reports and presented recommendations to senior International Business staff'],tags:['Market research','Competitor analysis','Pricing']},
+ {c:'brand',org:'Strategic HR Society, IoBM',d:'Jun 2023 – May 2025',role:'Marketing & Corporate Department Director',kpi:'+200% engagement',pts:['Led a 30-member team delivering 10+ campaigns, using engagement data to refine content; engagement up 200% and event attendance up 40% across 500+ students','Secured four corporate sponsorships and helped raise PKR 500,000','Managed relationships with corporate partners, societies and university stakeholders'],m:[['IMG_0185.jpg','Speaking at an IoBM event']],tags:['Team leadership','Sponsorship','Data-led content']},
+ {c:'brand',org:'National Foods Limited',d:'Jul – Aug 2023',role:'Marketing Intern',pts:['Supported brand marketing across multiple FMCG categories, creating consumer-facing promotional content','Contributed to recipe-mix packaging and creative concepts','Worked with 2+ creative agencies, reviewing assets and coordinating feedback','Ran competitor and retail observations with sales, trade marketing and brand teams'],m:[['banner.jpg','National recipe-mix range banner'],['bombay-biryani-karachi-khaas-campaign.jpg','Karachi Khaas Bombay Biryani campaign creative']],tags:['FMCG','Packaging','Agencies']},
+ {c:'research',org:'Martin Dow Marker (formerly Merck Pakistan)',d:'Jun – Jul 2023',role:'International Marketing Intern',kpi:'13+ markets analysed',pts:['Researched 13+ international pharmaceutical markets, analysing competitor pricing, portfolios, customer behaviour and market dynamics','Assessed expansion into Oman and Syria, including market conditions, registration requirements and competitive positioning','Prepared market intelligence reports and presented recommendations to senior International Business staff','Selected to represent 70 interns at the Martinship 2023 summer internship programme'],m:[['IMG_5302.jpg','At Martin Dow head office'],['IMG_5702.JPG','Speaking at the Martinship 2023 ceremony'],['IMG_5708.JPG','Recognised at Martinship 2023'],['1852d54a-2207-4d85-a1d6-4d5cfaa6899f.JPG','Representing 70 interns at Martinship 2023']],tags:['Market research','Competitor analysis','Pricing']},
  {c:'digital',org:'Rizz-United FC',role:'Founder & Content Creator',pts:['Built the club’s Instagram from scratch','Produced match graphics, short-form videos, countdowns and thumbnails','Managed content strategy, posting schedule and community engagement'],tags:['Short-form video','Content strategy','Community']}
 ];
 const F=[['all','All'],['brand','Brand'],['digital','Digital & social'],['research','Research'],['commercial','Sales']];
 const flt=document.getElementById('flt'),jb=document.getElementById('jobs');
 flt.innerHTML=F.map(([k,l],i)=>`<button data-k="${k}" aria-pressed="${!i}">${l}</button>`).join('');
-jb.innerHTML=jobs.map(j=>`<article class="job rv" data-c="${j.c}"><div><div class="org">${j.org}</div><div class="role">${j.role}</div>${j.d?`<div class="dt">${j.d}</div>`:''}${j.kpi?`<span class="kpi">${j.kpi}</span>`:''}</div><div><ul>${j.pts.map(p=>`<li>${p}</li>`).join('')}</ul><div class="pills">${j.tags.map(t=>`<span>${t}</span>`).join('')}</div></div></article>`).join('');
+jb.innerHTML=jobs.map(j=>`<article class="job rv" data-c="${j.c}"><div><div class="org">${j.org}</div><div class="role">${j.role}</div>${j.d?`<div class="dt">${j.d}</div>`:''}${j.kpi?`<span class="kpi">${j.kpi}</span>`:''}</div><div><ul>${j.pts.map(p=>`<li>${p}</li>`).join('')}</ul><div class="pills">${j.tags.map(t=>`<span>${t}</span>`).join('')}</div>${j.m?`<div class="media">${j.m.map(([s,c])=>`<button class="zoom" data-c="${c}"><img src="img/${s}" alt="${c}" loading="lazy"></button>`).join('')}</div>`:''}</div></article>`).join('');
 flt.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;flt.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));jb.querySelectorAll('.job').forEach(j=>j.classList.toggle('hide',b.dataset.k!=='all'&&j.dataset.c!==b.dataset.k))});
 
-const ph=[
- {bg:'linear-gradient(160deg,#e4002b,#8a0019)',h:'campus_ambassador',k:'Sign up today',s:'Campus campaign · story',cap:'Campaign promotion'},
- {bg:'linear-gradient(160deg,#2340ff,#0b1580)',h:'qbs.connect',k:'Event this Thursday',s:'Event branding · carousel',cap:'Event promotion'},
- {bg:'linear-gradient(160deg,#111,#2b2f36)',h:'rizz.united.fc',k:'Matchday',s:'2 days to go · countdown',cap:'Match graphics'},
- {bg:'linear-gradient(160deg,#ff5b3a,#c2261b)',h:'rizz.united.fc',k:'▶ Reel',s:'Short-form video · highlights',cap:'Reels & short-form'}
-];
-document.getElementById('phones').innerHTML=ph.map(p=>`<div><div class="ph"><div class="scr" style="background:${p.bg}"><div class="hd"><i></i>${p.h}</div><div class="bd"><b>${p.k}</b><span>${p.s}</span></div><div class="ft"><span>♥</span><span>💬</span><span>↗</span></div></div></div><div class="cap">${p.cap}</div></div>`).join('');
+const gl=[['IMG_0188.jpg','Lunar New Year recap post for @qbsconnect'],['IMG_5361%202.jpg','Lunar New Year 2026 event, QBS Connect'],['IMG_9009.JPG','QBS Connect team on campus digital screens'],['IMG_5853.jpg','CCI Campus Ambassadors activation, Coca-Cola İçecek']];
+document.getElementById('gal').innerHTML=gl.map(([s,c])=>`<button class="zoom" data-c="${c}"><img src="img/${s}" alt="${c}" loading="lazy"><span>${c}</span></button>`).join('');
 const rows=[["Queen's Business School Connect",'Social Media & Marketing','Instagram, LinkedIn, Digital Screens'],['SHRS IoBM','Marketing Director','Instagram, Facebook, LinkedIn, Banners'],['Rizz-United FC','Founder & Content Creator','Instagram'],['Coca-Cola Campus Campaign','Brand Ambassador','Instagram, WhatsApp, Facebook']];
 const hd=['Brand','Role','Platforms'];
 document.getElementById('tb').innerHTML=rows.map(r=>`<tr>${r.map((c,i)=>`<td data-l="${hd[i]}">${c}</td>`).join('')}</tr>`).join('');
@@ -319,13 +330,16 @@ document.getElementById('eg').innerHTML=ed.map(e=>`<div class="card rv${e.hi?' h
 const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
-const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;co.unobserve(e.target);const b=e.target,n=+b.dataset.n,em=b.querySelector('em'),suf=em?em.outerHTML:'';if(rm){b.innerHTML=n+suf;return}const t0=performance.now();const step=t=>{const k=Math.min(1,(t-t0)/1400),v=Math.round(n*(1-(1-k)**3));b.innerHTML=v+suf;if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}),{threshold:.5});
+const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;co.unobserve(e.target);const b=e.target,n=+b.dataset.n,em=b.querySelector('em'),suf=em?em.outerHTML:'';if(rm){b.innerHTML=n+suf;return}const t0=performance.now();const step=t=>{const k=Math.min(1,(t-t0)/1400),v=(n*(1-(1-k)**3)).toFixed(+(b.dataset.d||0));b.innerHTML=v+suf;if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}),{threshold:.5});
 document.querySelectorAll('[data-n]').forEach(el=>co.observe(el));
 
 const nav=document.getElementById('nav'),mb=document.getElementById('mb'),menu=document.getElementById('menu');
 addEventListener('scroll',()=>nav.classList.toggle('sh',scrollY>10),{passive:true});
 mb.addEventListener('click',()=>{const o=menu.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
 menu.addEventListener('click',e=>{if(e.target.tagName==='A'){menu.classList.remove('open');mb.setAttribute('aria-expanded',false)}});
+const lb=document.getElementById('lb');
+document.addEventListener('click',e=>{const z=e.target.closest('.zoom');if(!z)return;const i=z.querySelector('img');lb.querySelector('img').src=i.src;lb.querySelector('img').alt=i.alt;lb.querySelector('p').textContent=z.dataset.c;lb.showModal()});
+lb.addEventListener('click',e=>{if(e.target===lb||e.target.id==='lbx')lb.close()});
 const cp=document.getElementById('cp');
 cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById('em').textContent);cp.textContent='Copied ✓'}catch(e){cp.textContent='Select & copy above'}setTimeout(()=>cp.textContent='Copy email',2200)});
 }
